@@ -1,0 +1,7 @@
+docs/
+00-client-data.md
+src/img-raw/
+src/og.mjs
+undefined/
+node_modules/
+*.log
